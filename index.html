@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Caleb Sinsu : parcours universitaire en Math-Info, informatique, création de contenu, trading comme centre d'intérêt et culture manga.">
+  <meta name="theme-color" content="#090909">
+  <title>Caleb Sinsu — Portfolio personnel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="site-header">
+    <a class="logo" href="#accueil" aria-label="Retour à l'accueil">CS<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="navMenu">
+      <a href="#accueil" class="nav-link active">Accueil</a>
+      <a href="#apropos" class="nav-link">À propos</a>
+      <a href="#parcours" class="nav-link">Parcours</a>
+      <a href="#univers" class="nav-link">Mes univers</a>
+      <a href="#realisations" class="nav-link">Réalisations</a>
+      <a href="#contact" class="nav-link nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="accueil">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO PERSONNEL</p>
+        <h1>CALEB<br><span class="accent">SINSU.</span></h1>
+        <p class="hero-subtitle">Étudiant en Mathématiques-Informatique, passionné par la technologie, la création numérique, le trading et les univers de fiction.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#apropos">Découvrir mon univers <span>↘</span></a>
+          <a class="text-link" href="#realisations">Mes réalisations <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Apprendre</span></div>
+          <div><strong>02</strong><span>Créer</span></div>
+          <div><strong>03</strong><span>Évoluer</span></div>
+        </div>
+      </div>
+      <div class="hero-visual hero-photo reveal">
+        <img src="images/caleb-portrait.jpg" alt="Portrait de Caleb Sinsu en extérieur" fetchpriority="high">
+        <div class="hero-photo-shade"></div>
+        <div class="visual-caption"><span class="caption-line"></span><span>SCIENCE · TECHNOLOGIE · CRÉATIVITÉ</span></div>
+        <div class="floating-tag tag-top">MATH-INFO <b>✳</b></div>
+        <div class="floating-tag tag-bottom">CALEB SINSU <b>↗</b></div>
+      </div>
+      <a href="#apropos" class="scroll-cue"><span></span> DÉFILER POUR EXPLORER</a>
+    </section>
+
+    <section class="section about-section" id="apropos">
+      <div class="section-heading reveal"><p class="eyebrow">01 / QUI SUIS-JE ?</p><h2>Un esprit curieux,<br><span class="muted">en constante évolution.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-mark reveal">CS<span>.</span></div>
+        <div class="about-text reveal">
+          <p class="lead">Je suis Caleb Sinsu, étudiant à l'université à la Faculté des Sciences et Technologies, dans le département de Mathématiques-Informatique (Math-Info).</p>
+          <p>Mon parcours a commencé à l'école, s'est poursuivi à travers les études et continue aujourd'hui à l'université. Je construis progressivement mes connaissances en sciences, en informatique et dans les technologies numériques.</p>
+          <p>Je suis également passionné par le trading et l'analyse des marchés, la création de contenu, les mangas, les films de fiction et les idées qui peuvent devenir des projets concrets.</p>
+          <p>Ce site est mon carnet de parcours public : il présente ce qui m'intéresse aujourd'hui et pourra grandir avec mes futures expériences et réalisations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="parcours">
+      <div class="section-heading reveal"><p class="eyebrow">02 / MON PARCOURS</p><h2>Chaque étape<br><span class="accent">construit la suite.</span></h2><p class="section-intro">Un parcours d'apprentissage qui continue. Mon parcours m'a conduit de l'Institut Mayenga à l'Université de Kinshasa (UNIKIN), où je poursuis actuellement mes études.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-step">PREMIÈRES ANNÉES</p><h3>Les débuts à l'école</h3><p>Les premières bases de mon parcours scolaire : apprendre, découvrir et développer ma curiosité.</p></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-step">PARCOURS SCOLAIRE</p><h3>Institut Mayenga</h3><p>Mon parcours scolaire s’est poursuivi à l’Institut Mayenga, une étape importante dans la construction de mes connaissances.</p></article>
+        <article class="timeline-item current reveal"><span class="timeline-dot"></span><p class="timeline-step">AUJOURD'HUI · UNIVERSITÉ</p><h3>Université de Kinshasa (UNIKIN)</h3><p>Faculté des Sciences et Technologies, département de Mathématiques-Informatique (Math-Info). Je poursuis mon parcours universitaire et développe progressivement mes compétences scientifiques et informatiques.</p><span class="current-label">ÉTAPE ACTUELLE</span></article>
+      </div>
+    </section>
+
+    <section class="section interests-section" id="univers">
+      <div class="section-heading reveal"><p class="eyebrow">03 / MES UNIVERS</p><h2>Plusieurs passions,<br><span class="muted">une seule curiosité.</span></h2></div>
+      <div class="interest-grid">
+        <article class="interest-card tech reveal"><div class="interest-top"><span>01</span><span class="interest-symbol">⌘</span></div><h3>Informatique & technologie</h3><p>Programmation, développement web, systèmes d'exploitation, bases de données, Java, HTML, CSS, JavaScript et cybersécurité : j'apprends en pratiquant.</p><div class="tags"><span>Programmation</span><span>Web</span><span>Tech</span></div></article>
+        <article class="interest-card trading reveal"><div class="interest-top"><span>02</span><span class="interest-symbol">⌁</span></div><h3>Trading & marchés</h3><p>Je m'intéresse à l'analyse technique, à la lecture des graphiques, à la discipline et à la gestion du risque. Sniper King Trading est l'identité de contenu que je développe autour de cet intérêt.</p><div class="tags"><span>Analyse</span><span>Discipline</span><span>Apprentissage</span></div></article>
+        <article class="interest-card manga reveal"><div class="interest-top"><span>03</span><span class="interest-symbol">✦</span></div><h3>Mangas & fiction</h3><p>J'aime les univers imaginaires, les histoires bien construites et les personnages marquants. Itachi fait partie de mes personnages préférés, et Jujutsu Kaisen compte parmi mes univers favoris. J’aime aussi imaginer des histoires originales, notamment <strong>REGARD NOIR</strong>, un projet de manga en développement.</p><div class="tags"><span>Itachi</span><span>Jujutsu Kaisen</span><span>Fiction</span></div></article>
+        <article class="interest-card cinema reveal"><div class="interest-top"><span>04</span><span class="interest-symbol">✧</span></div><h3>Cinéma & super-héros</h3><p>Les films de fiction nourrissent mon imagination. Spider-Man est mon super-héros préféré, pour son univers et les défis auxquels il fait face.</p><div class="tags"><span>Films</span><span>Science-fiction</span><span>Spider-Man</span></div></article>
+        <article class="interest-card creator reveal"><div class="interest-top"><span>05</span><span class="interest-symbol">▶</span></div><h3>Création de contenu</h3><p>Je développe mon identité de créateur avec Mr BIT, un univers consacré à l'informatique et aux tutoriels. Je souhaite partager ce que j'apprends et documenter ma progression.</p><div class="tags"><span>YouTube</span><span>Mr BIT</span><span>Tutoriels</span></div></article>
+        <article class="interest-card ideas reveal"><div class="interest-top"><span>06</span><span class="interest-symbol">◎</span></div><h3>Idées & entrepreneuriat</h3><p>J'aime imaginer des solutions numériques, explorer des projets web et réfléchir à la manière de transformer une idée en quelque chose d'utile.</p><div class="tags"><span>Innovation</span><span>Projets</span><span>Créativité</span></div></article>
+      </div>
+      <p class="note">Les domaines présentés sont mes centres d'intérêt et mes axes d'apprentissage. Ils ne constituent pas une liste de diplômes ou de certifications.</p>
+    </section>
+
+    <section class="section creator-section">
+      <div class="creator-panel reveal">
+        <div class="creator-copy"><p class="eyebrow">04 / MA CHAÎNE YOUTUBE</p><h2>SNIPER KING <span class="accent">TRADING.</span></h2><p>Ma chaîne dédiée à mon univers autour du trading : apprentissage, analyse des marchés, discipline et partage de contenu. Je souhaite y documenter ma progression et partager mes connaissances au fil du temps.</p><a class="button button-primary" href="https://youtube.com/@sniperkingtrading?si=T-wFDtAZsuSRj_P6" target="_blank" rel="noopener noreferrer">Visiter ma chaîne YouTube <span>↗</span></a><p class="small-note">Je développe également un univers de création informatique sous le nom MR BIT.</p></div>
+        <div class="play-mark">▶</div>
+      </div>
+    </section>
+
+    <section class="section photos-section" id="galerie">
+      <div class="section-heading reveal"><p class="eyebrow">05 / EN IMAGES</p><h2>Quelques instants<br><span class="muted">de mon parcours.</span></h2><p class="section-intro">Des portraits et un aperçu de mon environnement autour du trading et de l'apprentissage.</p></div>
+      <div class="photo-grid">
+        <figure class="photo-card photo-main reveal"><img src="images/caleb-portrait.jpg" alt="Portrait de Caleb Sinsu en extérieur"><figcaption>Caleb Sinsu · Portrait</figcaption></figure>
+        <figure class="photo-card reveal"><img src="images/caleb-trading.jpg" alt="Caleb devant un ordinateur affichant des graphiques de marché"><figcaption>Curiosité pour les marchés</figcaption></figure>
+        <figure class="photo-card reveal"><img src="images/caleb-casual.jpg" alt="Caleb dans un espace de détente"><figcaption>Un instant du quotidien</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="realisations">
+      <div class="section-heading reveal"><p class="eyebrow">06 / RÉALISATIONS</p><h2>Le début d'une <span class="accent">collection.</span></h2><p class="section-intro">Je préfère présenter honnêtement les projets terminés. Cette rubrique est prête à accueillir les prochaines réalisations.</p></div>
+      <div id="projectList" class="projects-list"></div>
+      <div class="empty-hint" id="emptyHint">Tes prochaines réalisations pourront apparaître ici. Utilise le bouton « Gérer mon portfolio » pour en ajouter sans toucher au code.</div>
+      <div class="manage-wrap"><button class="button button-outline" id="openManager">＋ Gérer mon portfolio</button></div>
+    </section>
+
+    <section class="quote-section"><div class="quote-symbol">“</div><p class="quote-text">La progression commence<br>quand on décide d'apprendre.</p><p class="quote-author">— UNE PHILOSOPHIE PERSONNELLE</p></section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal"><p class="eyebrow">07 / CONTACT</p><h2>Restons en <span class="accent">contact.</span></h2><p class="section-intro">Pour échanger autour de la technologie, de la création, des idées ou de futurs projets.</p></div>
+      <div class="contact-panel reveal"><div><p class="eyebrow">OUVRONS LA DISCUSSION</p><h3>Chaque bonne idée<br>commence par un échange.</h3></div><a class="button button-primary" id="emailLink" href="mailto:tonadresse@email.com">M'envoyer un e-mail <span>↗</span></a></div>
+      <div class="social-links" id="socialLinks"><a href="https://youtube.com/@sniperkingtrading?si=T-wFDtAZsuSRj_P6" target="_blank" rel="noopener noreferrer">YouTube · Sniper King Trading ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#accueil">CS<span>.</span></a><p>© <span id="year"></span> CALEB SINSU. Tous droits réservés.</p><a href="#accueil" class="back-top">RETOUR EN HAUT ↑</a></footer>
+
+  <dialog class="manager-dialog" id="managerDialog">
+    <div class="manager-header"><div><p class="eyebrow">ESPACE PERSONNEL</p><h2>Gérer mon portfolio</h2></div><button class="close-dialog" id="closeManager" aria-label="Fermer">×</button></div>
+    <p class="manager-info">Ajoute tes réalisations, modifie ta présentation et renseigne tes liens. Les changements sont enregistrés dans ce navigateur, sans modifier les fichiers du site.</p>
+    <form id="profileForm" class="manager-form">
+      <h3>Mes informations</h3>
+      <label>Petite présentation<textarea id="bioInput" rows="3" placeholder="Quelques lignes pour te présenter..."></textarea></label>
+      <label>Adresse e-mail publique<input id="emailInput" type="email" placeholder="exemple@email.com"></label>
+      <label>Lien YouTube<input id="youtubeInput" type="url" placeholder="https://youtube.com/@..."></label>
+      <label>Lien Instagram<input id="instagramInput" type="url" placeholder="https://instagram.com/..."></label>
+      <label>Lien TikTok<input id="tiktokInput" type="url" placeholder="https://tiktok.com/@..."></label>
+      <label>Lien GitHub<input id="githubInput" type="url" placeholder="https://github.com/..."></label>
+      <button class="button button-primary" type="submit">Enregistrer mes informations</button>
+    </form>
+    <form id="projectForm" class="manager-form">
+      <h3>Ajouter une réalisation</h3>
+      <label>Nom du projet<input id="projectTitle" required maxlength="70" placeholder="Ex. Mon premier site web"></label>
+      <label>Petite description<textarea id="projectDescription" required rows="3" maxlength="350" placeholder="Explique ce que tu as réalisé..."></textarea></label>
+      <label>Technologies ou mots-clés<input id="projectTags" maxlength="100" placeholder="HTML, CSS, JavaScript"></label>
+      <label>Lien du projet (facultatif)<input id="projectUrl" type="url" placeholder="https://..."></label>
+      <button class="button button-primary" type="submit">＋ Ajouter la réalisation</button>
+    </form>
+    <div class="manager-form"><h3>Mes réalisations enregistrées</h3><div id="managerProjectList" class="manager-project-list"></div></div>
+    <div class="manager-footer"><button class="button button-outline" id="exportData" type="button">Exporter mes données</button><button class="reset-button" id="resetData" type="button">Réinitialiser les données locales</button></div>
+    <p class="manager-warning">Important : ce mode simple enregistre les données uniquement dans le navigateur et sur l'appareil utilisé. Les visiteurs d'un site publié ne verront pas automatiquement tes changements. Pour partager les modifications sur Internet et entre appareils, il faudra ensuite connecter un espace d'administration en ligne.</p>
+  </dialog>
+</body>
+</html>
